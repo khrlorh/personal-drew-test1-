@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome Page</title>
+ <link rel="stylesheet"  href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+ <link rel="stylesheet"  href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap">
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond&display=swap">
+ <link rel="stylesheet"  href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap">
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;700&display=swap">
+ <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Palette&display=swap">
+
+  <style>
+    body {
+      margin: 0px;
+      background-color: #114e51;
+      font-family: 'Anton', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #f07b3f;
+      min-height: 100vh; 
+    }
+
+     nav {
+      background-color: #0b3a3c; 
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      position: fixed;
+    }
+
+    nav a {
+      color: #f5f5f5; 
+      text-decoration: none;
+      margin: 0 25px;
+      font-size: 18px;
+      transition: color 0.3s, 0.3s;
+    }
+
+    nav a:hover {
+      color: #f07b3f;
+      transform: scale(1.1);
+    }
+
+    .song-selection {
+      margin-top: 80px; 
+      text-align: center;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .song-item {
+      width: 400px;
+      height: 200px;
+      position: relative;
+      cursor: pointer;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: 0.3s; 
+    }
+
+    .song-item:hover {
+      transform: scale(1.05);
+    }
+
+    .song-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: 0.4s ease-in-out;
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    .song-item img.gif {
+      opacity: 0;
+    }
+
+    .song-item:hover img.static {
+      opacity: 0;
+    }
+
+    .song-item:hover img.gif {
+      opacity: 1;
+    }
+
+    .song-title {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      font-size: 13px;
+      font-weight: bold;
+      padding: 3px 0;
+      text-align: center;
+    }
+
+    .hope { 
+        color: #c9b3ff;
+     font-family: 'Cormorant Garamond', serif;
+    
+    }
+    .fly { 
+         font-family: 'Cinzel', serif;
+        font-size: 11px;
+     }
+
+    .ditto { 
+        font-family: 'Poppins', sans-serif;
+        color: #E8E6D8;
+     }
+
+    .nobody { 
+    font-family: 'Raleway', sans-serif;
+    color: #e4d250;
+    }
+    .oyasumination { 
+       font-family: 'Palette', sans-serif;
+    color: #3b8d68; 
+     }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#">About Me</a>
+    <a href="playlists.html">My Playlists</a>
+  </nav>
+
+  <div class="song-selection">
+    <h2>Welcome to my Playlists</h2>
+
+    <div class="row">
+      <div class="song-item">
+        <img class="static" src="https://moewalls.com/wp-content/uploads/2024/05/robin-honkai-star-rail-thumb.jpg" alt="1">
+       <a href="song1.html"> <img class="gif" src="https://i.pinimg.com/originals/7a/b9/69/7ab969a0706c111dda457bf4b0febe3a.gif" alt="1 GIF"> </a>
+        <div class="song-title hope">Hope is the Thing with Feathers</div>
+      </div> </a>
+      <div class="song-item">
+        <img class="static" src="https://lh3.googleusercontent.com/5ckcbXB3lCN4ebU9xHEYaVTCTs3WG9VqPgcwlnBzOo2Cf8bX2Ih7TSjBSYIp0l0t4vCECDAsO8vs88Y_=w2880-h1200-p-l90-rj" alt="2">
+        <a  href="song2.html"> <img class="gif" src="https://media1.tenor.com/m/gZGoStLrmNUAAAAd/yi-sang-limbus-company.gif" alt="2 GIF"> </a>
+        <div class="song-title fly">Fly, My Wings</div>
+      </div>
+      <div class="song-item">
+        <img class="static" src="https://images.lifestyleasia.com/wp-content/uploads/sites/2/2024/05/29131014/newjeans-how-sweet-promo-image-landscape-1.jpeg" alt="3">
+       <a href="song3.html"> <img class=gif src="https://i.pinimg.com/originals/c1/ea/59/c1ea59af5b067eb68dc02c705e8cfcf7.gif" alt="3 GIF"> </a>
+        <div class="song-title ditto">Ditto</div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="song-item">
+        <img class="static" src="https://media.pitchfork.com/photos/645d40634f4e20edab39a90b/16:9/w_1280,c_limit/Mitski-Be-the-Cowboy.jpg?mbid=social_retweet" alt="4">
+        <img class="gif" src="https://media1.tenor.com/m/eBnliSMmV3QAAAAd/mitski-miyawaki-mitski.gif" alt="4 GIF">
+        <div class="song-title nobody">Nobody</div>
+      </div>
+      <div class="song-item">
+        <img class="static" src="https://i.ytimg.com/vi/7Bnir0BL1S4/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD7GaDJfwxjCx-xDA8SUdp_d-TRmw" alt="5">
+        <img class="gif" src="https://media1.tenor.com/m/2e4Fs05MjtMAAAAd/oyasumination-ippotsk.gif" alt="5 GIF">
+        <div class="song-title oyasumination">Oyasumination</div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
